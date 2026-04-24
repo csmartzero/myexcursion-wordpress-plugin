@@ -1,0 +1,12 @@
+{
+    "name": "canariassmart/myexcursion",
+    "description": "A WordPress plugin for managing excursions.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "CanariasSmart"
+        }
+    ],
+    "require": {}
+}
